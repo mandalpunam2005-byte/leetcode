@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0209-minimum-size-subarray-sum](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0287-find-the-duplicate-number) |
+| [0327-count-of-range-sum](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0327-count-of-range-sum) |
 | [0457-circular-array-loop](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0457-circular-array-loop) |
 | [0525-contiguous-array](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0560-subarray-sum-equals-k) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0287-find-the-duplicate-number) |
+| [0327-count-of-range-sum](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0327-count-of-range-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/mandalpunam2005-byte/leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/mandalpunam2005-byte/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Bit Manipulation
@@ -164,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0053-maximum-subarray) |
+| [0327-count-of-range-sum](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0327-count-of-range-sum) |
 | [0918-maximum-sum-circular-subarray](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0918-maximum-sum-circular-subarray) |
 ## Queue
 |  |
@@ -181,4 +184,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/mandalpunam2005-byte/leetcode/tree/master/2076-process-restricted-friend-requests) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0327-count-of-range-sum](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0327-count-of-range-sum) |
+## Segment Tree
+|  |
+| ------- |
+| [0327-count-of-range-sum](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0327-count-of-range-sum) |
+## Merge Sort
+|  |
+| ------- |
+| [0327-count-of-range-sum](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0327-count-of-range-sum) |
+## Ordered Set
+|  |
+| ------- |
+| [0327-count-of-range-sum](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0327-count-of-range-sum) |
+## Treap
+|  |
+| ------- |
+| [0327-count-of-range-sum](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0327-count-of-range-sum) |
 <!---LeetCode Topics End-->

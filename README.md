@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0018-4sum) |
 | [0053-maximum-subarray](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0053-maximum-subarray) |
+| [0056-merge-intervals](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0075-sort-colors) |
 | [0152-maximum-product-subarray](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0209-minimum-size-subarray-sum](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0209-minimum-size-subarray-sum) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0018-4sum) |
+| [0056-merge-intervals](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0075-sort-colors) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0977-squares-of-a-sorted-array](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0977-squares-of-a-sorted-array) |
@@ -60,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/mandalpunam2005-byte/leetcode/tree/master/0075-sort-colors) |
 ## Bubble Sort
 |  |
